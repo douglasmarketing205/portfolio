@@ -1,0 +1,252 @@
+{
+  "adapt": {
+    "name": "Adapt Finance Group",
+    "preview": "assets/adapt.webp",
+    "previewAlt": "Screenshot of Adapt Finance Group website",
+    "overview": "A specialist property and business finance website presenting lending solutions and enquiry routes.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Specialist funding service pages",
+      "Clear enquiry calls to action",
+      "Commercial brand presentation"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "home-section": {
+    "name": "Home Liverpool",
+    "preview": "assets/home-section.webp",
+    "previewAlt": "HOME Liverpool — A Liverpool Institution section",
+    "overview": "A restaurant website showcasing the atmosphere, menus, dining experiences and private events at HOME Bar & Grill in Liverpool.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Restaurant gallery and visual storytelling",
+      "Menu access and table booking links",
+      "Private hire enquiries",
+      "Location and contact information"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "aragon": {
+    "name": "Aragon Cannes",
+    "preview": "assets/aragon.webp",
+    "previewAlt": "Screenshot of Aragon Cannes website",
+    "overview": "A luxury property website presenting an exclusive villa in Cannes, with emphasis on location, imagery and private guest experiences.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Property and service information",
+      "Photographic presentation",
+      "Reservation and contact enquiries"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "bathrooms": {
+    "name": "Discount Bathrooms",
+    "preview": "assets/bathrooms.webp",
+    "previewAlt": "Screenshot of Discount Bathrooms website",
+    "overview": "A home improvement website showcasing bathroom design, installation services and product collections for regional showrooms.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Bathroom collections and inspiration",
+      "Consultation and quote enquiries",
+      "Showroom information",
+      "Product and service navigation"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "broker": {
+    "name": "Broker Club",
+    "preview": "assets/broker.webp",
+    "previewAlt": "Screenshot of Broker Club website",
+    "overview": "A specialist property finance network website connecting visitors with local brokers across the UK.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Nationwide broker network information",
+      "County selection on the contact form",
+      "Newsletter signup",
+      "Membership enquiry journey"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "dolce-vita": {
+    "name": "Dolce Vita Restaurant",
+    "preview": "assets/dolce-vita.webp",
+    "previewAlt": "Screenshot of Dolce Vita Restaurant website",
+    "overview": "An Italian restaurant website for Ainsdale, centred on the dining experience, menus, table reservations and private dining.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Dining and menu pages",
+      "External table reservation links",
+      "Private dining enquiries",
+      "Guest reviews and location information"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "mark-wakefield": {
+    "name": "Mark Wakefield Demolition",
+    "preview": "assets/mark-wakefield.webp",
+    "previewAlt": "Screenshot of Mark Wakefield Demolition website",
+    "overview": "A commercial demolition contractor website presenting nationwide services, industry expertise and project credentials.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Service and accreditation pages",
+      "Case study navigation",
+      "Quote and contact enquiries",
+      "Sector-specific information"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "southbank": {
+    "name": "Southbank Club",
+    "preview": "assets/southbank.webp",
+    "previewAlt": "Screenshot of Southbank Club website",
+    "overview": "A London health and fitness club website presenting the gym, squash courts, classes, wellness facilities and membership experience.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Gym, squash and class information",
+      "Membership enquiry journey",
+      "Location and facilities",
+      "Member testimonials"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "class": {
+    "name": "Class by Callaghan Fitness",
+    "preview": "assets/class.webp",
+    "previewAlt": "Screenshot of Class by Callaghan Fitness website",
+    "overview": "A fitness studio website presenting classes, personal training, membership options and the community behind the studio.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Class and personal training information",
+      "Membership and booking journeys",
+      "Studio imagery and brand identity"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "lake-house": {
+    "name": "The Lake House Waterloo",
+    "preview": "assets/lake-house.webp",
+    "previewAlt": "Screenshot of The Lake House Waterloo website",
+    "overview": "A hospitality destination website bringing together a lakeside restaurant, hotel accommodation, events, weddings and corporate venue hire.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Restaurant and room booking routes",
+      "Events and weddings pages",
+      "Category-led homepage navigation",
+      "News and FAQs"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "feast": {
+    "name": "Feast at the Mills",
+    "preview": "assets/feast.webp",
+    "previewAlt": "Screenshot of Feast at the Mills website",
+    "overview": "A Wigan hospitality and entertainment website promoting food, drink, live music and events.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Events and what’s-on content",
+      "Food and drink menus",
+      "Booking and gift card links",
+      "Social media navigation"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "afig": {
+    "name": "AFIG",
+    "preview": "assets/afig.webp",
+    "previewAlt": "Screenshot of AFIG website",
+    "overview": "A specialist finance brand website offering direct entry points for borrowing and the Broker Club network.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Borrowing and broker navigation",
+      "Finance service information",
+      "Newsletter signup",
+      "Contact information"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "emilys": {
+    "name": "Emily's Formby",
+    "preview": "assets/emilys.webp",
+    "previewAlt": "Screenshot of Emily's Formby website",
+    "overview": "A botanical restaurant website in Formby, showcasing breakfast, evening dining and private gatherings.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Online table booking widget",
+      "Food and drinks menus",
+      "Private dining information",
+      "Social and location links"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "penelopes": {
+    "name": "Penelope's Birkdale",
+    "preview": "assets/penelopes.webp",
+    "previewAlt": "Screenshot of Penelope's Birkdale website",
+    "overview": "A hospitality website for Penelope’s on the Park, presenting restaurant dining, menus and private occasions.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Online table booking widget",
+      "Menu access",
+      "Private dining page",
+      "Location and social links"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "brunch": {
+    "name": "Brunch & Cocktail Club",
+    "preview": "assets/brunch.webp",
+    "previewAlt": "Screenshot of Brunch & Cocktail Club website",
+    "overview": "A Liverpool restaurant and cocktail venue website focused on brunch, drinks, events and private celebrations.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Online table booking widget",
+      "Brunch, drinks and bottomless brunch menus",
+      "Private hire and events information"
+    ],
+    "technologies": [],
+    "outcomes": []
+  },
+  "albatross": {
+    "name": "Albatross Lending Group",
+    "preview": "assets/albatross.webp",
+    "previewAlt": "Screenshot of Albatross Lending Group website",
+    "overview": "A specialist lending website presenting the lender’s finance offering and its commercial brand.",
+    "challenge": "",
+    "role": "",
+    "features": [
+      "Finance information and enquiry routes",
+      "Commercial brand presentation"
+    ],
+    "technologies": [],
+    "outcomes": []
+  }
+}
